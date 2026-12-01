@@ -1,0 +1,23 @@
+name: pdf_khan
+description: PDF reader and editor for Persian, Arabic and English.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  pdfrx: ^1.1.0
+  pdf: ^3.11.0
+  printing: ^5.13.0
+  google_fonts: ^6.2.1
+  file_picker: ^8.1.0
+  path_provider: ^2.1.4
+  share_plus: ^10.0.0
+
+flutter:
+  uses-material-design: true
